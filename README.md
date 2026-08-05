@@ -1,6 +1,6 @@
 # CalculatorsUniverse — 422 Free Online Calculators
 
-[![Tools](https://img.shields.io/badge/Tools-415-blueviolet)](https://calculatorsuniverse.com)
+[![Tools](https://img.shields.io/badge/Tools-422-blueviolet)](https://calculatorsuniverse.com)
 [![License](https://img.shields.io/badge/License-Free-green)](https://calculatorsuniverse.com)
 [![No Login](https://img.shields.io/badge/Login-Not%20Required-brightgreen)](https://calculatorsuniverse.com)
 [![No Ads](https://img.shields.io/badge/Ads-None-brightgreen)](https://calculatorsuniverse.com)
